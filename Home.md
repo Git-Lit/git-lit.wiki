@@ -22,8 +22,7 @@ We'll add more structure to this later, but for now it's just a single page to r
 - Most pages - 32,072 - also DNB (see above)
 - Fewest pages - 4 (two instances + one with 5 pages)
 - Best represented authors - 154 books Byron, 106 Sir Walter Scott, 103 Mrs. Henry Wood, all other less than 100
-- 19,260 authors with only a single book, 3,471 authors with two books, 1,178 with three books, 547 with four, 309 with five, 489 with 6-10, 245 with 10-20 books, 84 with 20-50 books, and 8 authors with 50 more more books.
-
+- 19,260 authors with only a single book, 3,471 authors with two books, 1,178 with three books, 547 with four, 309 with five, 489 with 6-10, 245 with 10-20 books, 84 with 20-50 books, and 7 authors with 50 more more books.
 
 
 **Top languages**
