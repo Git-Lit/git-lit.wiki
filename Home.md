@@ -2,8 +2,26 @@ Welcome to the git-lit wiki!
 
 We'll add more structure to this later, but for now it's just a single page to record various interesting/useful bits of information.
 
+- [Developer Tips](#developer-tips)
 - [Corpus Statistics](#corpus-statistics)
 - [File Naming Conventions](#file-naming-conventions)
+
+## Developer Tips ##
+
+Quickstart
+```
+git clone git@github.com:Git-Lit/git-lit.git
+cd git-lit
+virtualenv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+If use MacPorts and get a complaint about an old version of the `libxml2` dynamic library when importing `lxml`, using the following command may help (but can be improved upon since it breaks access to other dynamic libraries which are part of the base OS, so should only be used temporarily in a single process).
+
+`export DYLD_LIBRARY_PATH=/opt/local/lib`
+
+
 
 ## Corpus Statistics ##
 (move highlights to main readme)
