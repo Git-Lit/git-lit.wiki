@@ -1,10 +1,27 @@
-Corpus details
+## Overview
 
 The initial git-lit corpus comes British Library and is the output of a Microsoft / British Library project done in 2007.
 
 - [Statistics](#statistics)
 
+## Selection criteria
 
+It probably makes sense to prioritize work on the BL corpus in phases and some volumes may be so low priority as to not be worth including at all.
+
+_Please add, rearrange, discuss!_
+
+### Higher priority
+
+- Rare or unique editions
+- Good quality OCR
+- "easy"
+
+### Lower priority
+
+- editions which have high quality text available from Project Gutenberg or other sources or which are actively being worked on at another site (e.g. DNB at WikiSource)
+- editions which don't have all volumes scanned, e.g. 002462923 where we have only have 9 volumes (2, 4, 13, 15, 18, 22, 27, 30, 33) of a 20 bound volume set (34 logical volumes)
+- low quality OCR
+- "difficult," whatever that means (or should we not care)
 
 ## Statistics ##
 (move highlights to main readme)
