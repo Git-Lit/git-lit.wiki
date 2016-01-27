@@ -1,10 +1,16 @@
 ## Overview
 
-The initial git-lit corpus comes British Library and is the output of a Microsoft / British Library project done in 2007.
+The initial git-lit corpus comes from the British Library Labs 19th Century Books collection of 68,000 volumes (25 million pages) published between 1789 and 1914.  The 65,000 books represent less than 7% of the British Library's 1+ million book collection, but they are *not* a _representative_ sample and they're not necessarily first or significant editions.
 
+The Microsoft funded scanning project done in 2006 focused on a single physical storage area containing books collected between 1850 and 1975 in four subject areas: English literature, geography, general history, and philosophy (as those subject areas were defined at the time).  They are predominantly in English and published in Britain between 1800 and 1936. Due to scanning limitations, all volumes which were not 18.5-30.5cm tall and less than 10 cm thick were excluded.
+
+http://labs.bl.uk/Digital+Collections+-+Books+and+Text#x19th Century Books
+
+
+- [Selection Criteria](#selection-criteria)
 - [Statistics](#statistics)
 
-## Selection criteria
+## Selection Criteria
 
 It probably makes sense to prioritize work on the BL corpus in phases and some volumes may be so low priority as to not be worth including at all.
 
@@ -15,6 +21,7 @@ _Please add, rearrange, discuss!_
 - Rare or unique editions
 - Good quality OCR
 - "easy"
+- popular?
 
 ### Lower priority
 
@@ -94,3 +101,17 @@ CAREY, Rosa Nouchette.	40
 Marshall, Emma, 1830-1899	40
 Riddell, J. H., Mrs., 1832-1906.	40
 ```
+
+=== Top 10 downloads from JISC Historic Books Aug 2011 - Feb 2013
+(per YouTube video from 2013 describing the collection)
+
+1. Mariana Starke, Information and Directions for Travellers to the Continent
+2. Spenser, Complete Works
+3. Rae, Newfoundland to Manitoba
+4. Blake, Selections from Writings of William Blake
+5. Dictionary of National Biography
+6. A non-military journal, or observations made in Egypt..
+7. Stickney, Women of England, their social duties...
+8. Evans, Letters written during a tour through South Wales
+9. Barrie, City of Dundee illustrated
+10. Bey, Travels of Ali Bey
