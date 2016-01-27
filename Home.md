@@ -17,19 +17,20 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-If use MacPorts and get a complaint about an old version of the `libxml2` dynamic library when importing `lxml`, using the following command may help (but can be improved upon since it breaks access to other dynamic libraries which are part of the base OS, so should only be used temporarily in a single process).
+If use MacPorts and get a complaint about an old version of the `libxml2` dynamic library when importing `lxml`, using the following command may help:
 
 `export DYLD_LIBRARY_PATH=/opt/local/lib`
 
+This, however, can break other things (like `git`), so a better solution is to preface commands that need it with the definition, e.g.
 
+`DYLD_LIBRARY_PATH=/opt/local/lib python stats.py -r data`
 
 ## Corpus Statistics ##
 (move highlights to main readme)
 
-- 65,235 volumes
-- 49,455 editions
+- 49,455 editions, comprising 65,235 volumes
 - 43,404 single volume editions
-- 7,149 multi-volume editions with 21,831 volumes
+- 7,149 multi-volume editions with 21,831 volumes total
 - 28 languages (but overwhelmingly English, of course)
 - 25,572 personal authors
 - 810 corporate authors
@@ -111,6 +112,7 @@ The file name format is:
 
 `{book id}_{volume}_{version?}-{page count}pgs__{?unknown?}_dat.zip`
 
+- `book id` is the Aleph system number (sysnum) of the catalog record for the original.  This is different from the sysnum associated with catalog record for the electronic resource created by the scanning.
 - `volume` is 0 for single volume editions or 1-N for N volume editions
 - `version` is always 1.  My guess is that it's to allow for rescans, but this should be confirmed with BL.
 - `page count` is per volume
