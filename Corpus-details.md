@@ -22,6 +22,7 @@ _Please add, rearrange, discuss!_
 - Good quality OCR
 - "easy"
 - popular?
+- balanced author gender, nationality?
 
 ### Lower priority
 
@@ -48,8 +49,58 @@ _Please add, rearrange, discuss!_
 - Best represented authors - 154 books Byron, 106 Sir Walter Scott, 103 Mrs. Henry Wood, all other less than 100
 - 19,260 authors with only a single book, 3,471 authors with two books, 1,178 with three books, 547 with four, 309 with five, 489 with 6-10, 245 with 10-20 books, 84 with 20-50 books, and 7 authors with 50 more more books.
 
+### Top Languages 
+(original code + language detection for unknowns)
 
-**Top languages**
+```
+English	34907	70.6%
+French	 3857	 7.8%
+German	 3222	 6.5%
+Unknown	 3073	 6.2%
+Spanish	  757	 1.5%
+Italian	  694	 1.4%
+Multiple  576	 1.2%
+Russian   557	 1.1%
+Dutch	  552	 1.1%
+```
+
+
+### Top Authors**
+```
+Byron, George Gordon Byron, Baron, 1788-1824	154
+Scott, Walter, Sir, 1771-1832	106
+Wood, Henry, Mrs., 1814-1887.	103
+Oliphant, Mrs. (Margaret), 1828-1897.	74
+Dickens, Charles, 1812-1870	66
+Shakespeare, William, 1564-1616	61
+Marryat, Florence, 1837-1899.	58
+Goldsmith, Oliver, 1730?-1774	55
+Dryden, John, 1631-1700.	48
+Ainsworth, William Harrison, 1805-1882.	47
+Burns, Robert, 1759-1796	45
+Payn, James, 1830-1898.	42
+FENN, George Manville.	41
+Norie, J. W. (John William), 1772-1843.	41
+CAREY, Rosa Nouchette.	40
+Marshall, Emma, 1830-1899	40
+Riddell, J. H., Mrs., 1832-1906.	40
+```
+
+### Top 10 downloads from JISC Historic Books Aug 2011 - Feb 2013
+(per YouTube video from 2013 describing the collection)
+
+1. Mariana Starke, Information and Directions for Travellers to the Continent
+2. Spenser, Complete Works
+3. Rae, Newfoundland to Manitoba
+4. Blake, Selections from Writings of William Blake
+5. Dictionary of National Biography
+6. A non-military journal, or observations made in Egypt..
+7. Stickney, Women of England, their social duties...
+8. Evans, Letters written during a tour through South Wales
+9. Barrie, City of Dundee illustrated
+10. Bey, Travels of Ali Bey
+
+### All languages (original coding)
 ```
 eng	19250
 und	18877
@@ -80,38 +131,3 @@ nno	2
 slo	2
 slv	2
 ```
-
-**Top Authors**
-```
-Byron, George Gordon Byron, Baron, 1788-1824	154
-Scott, Walter, Sir, 1771-1832	106
-Wood, Henry, Mrs., 1814-1887.	103
-Oliphant, Mrs. (Margaret), 1828-1897.	74
-Dickens, Charles, 1812-1870	66
-Shakespeare, William, 1564-1616	61
-Marryat, Florence, 1837-1899.	58
-Goldsmith, Oliver, 1730?-1774	55
-Dryden, John, 1631-1700.	48
-Ainsworth, William Harrison, 1805-1882.	47
-Burns, Robert, 1759-1796	45
-Payn, James, 1830-1898.	42
-FENN, George Manville.	41
-Norie, J. W. (John William), 1772-1843.	41
-CAREY, Rosa Nouchette.	40
-Marshall, Emma, 1830-1899	40
-Riddell, J. H., Mrs., 1832-1906.	40
-```
-
-=== Top 10 downloads from JISC Historic Books Aug 2011 - Feb 2013
-(per YouTube video from 2013 describing the collection)
-
-1. Mariana Starke, Information and Directions for Travellers to the Continent
-2. Spenser, Complete Works
-3. Rae, Newfoundland to Manitoba
-4. Blake, Selections from Writings of William Blake
-5. Dictionary of National Biography
-6. A non-military journal, or observations made in Egypt..
-7. Stickney, Women of England, their social duties...
-8. Evans, Letters written during a tour through South Wales
-9. Barrie, City of Dundee illustrated
-10. Bey, Travels of Ali Bey
